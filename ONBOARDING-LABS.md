@@ -1,6 +1,6 @@
 Important intersections with the code occur at devconfig.py, interfaces, google drive  This page aims to provide a step-by-step on how to 'escalate' a new lab using V2.
 
-This site is a clone of 'ONBOARDING-LABS.md' from [ESCALATE_Capture](https://github.com/darkreactions/ESCALATE_Capture/wiki). Last updated on May 26th, 2020.  Report V1.11 
+This site is a clone of 'ONBOARDING-LABS.md' from [ESCALATE_Capture](https://github.com/darkreactions/ESCALATE_Capture/wiki/ONBOARDING-LABS). Last updated on May 26th, 2020.  Report V1.11 
 
 
 **It is vital that old experiments can still be handled regardless of changes to the code.**
@@ -67,5 +67,7 @@ There are rudimentary validation processes in place using 'pytest'.  Running pyt
     `python runme.py dev -d dev --raw 1 --debug 1`
 
 Schemas in `ESCALATE_report/tests/validation/` can be updated to update some of the inline validation.  A document describing general ESCALATE data structures [can be found here](https://github.com/darkreactions/ESCALATE_Capture/blob/master/capture/DataStructures_README.md)
+
+Be sure to add any new functionality which should be tested to the [dev dataset](https://drive.google.com/drive/u/1/folders/1ja-IJ-vqcCd6N5iy5qPs4fIuwj5GJXmD).  Existing notes are available on [Using-Development-Environment](https://github.com/darkreactions/ESCALATE_Capture/wiki/Using-Development-Environment) (i.e., making sure that both capture and report continue to support older data and new data).
 
 Adding support for new lab is still a cumbersome process. There are a few places where the notation remains unclear and where the devconfig appears to be redundant.  Please feel free to create and issue to resolve this problem.
